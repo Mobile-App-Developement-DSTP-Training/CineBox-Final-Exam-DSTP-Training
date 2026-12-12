@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # cinebox
 
 A new Flutter project.

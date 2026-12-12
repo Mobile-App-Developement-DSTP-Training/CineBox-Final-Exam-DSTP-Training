@@ -14,6 +14,5 @@ https://www.figma.com/design/hsm1Wy54flaxiJJ1pcMVCY/CineBox-%E2%80%93-Flutter-Ex
 
 
 =======
-# CineBox-Final-Project-DSTP-Training
-This is the final Project conducted as a final Exam during Digital skills training program at Ashrietech
->>>>>>> origin/main
+# CineBox-Final-Exam-DSTP-Training
+This is the final exam conducted as a final Exam during Digital skills training program at Ashrietech
